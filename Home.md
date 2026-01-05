@@ -1,5 +1,3 @@
-![Orion Script Logo](https://github.com/TheFluxite/OrionScript/blob/master/OrionScriptLogo1Square.png?raw=true)
-
 **OrionScript** is an **open-source programming language** developed by the **Orion Foundation**.
 The Orion Foundation was founded by a single creator known as **Noctigon / Fluxpoint**.
 
@@ -88,3 +86,5 @@ You can help by:
 ## 📜 License
 
 License information will be added soon.
+
+![Orion Script Logo](https://github.com/TheFluxite/OrionScript/blob/master/OrionScriptLogo1Square.png?raw=true)
