@@ -1,9 +1,3 @@
-Here’s a **clean, ready-to-paste GitHub Wiki page** written in Markdown for **OrionScript**. It’s structured to look professional and wiki-friendly, while staying true to your original content.
-
----
-
-# Orion Script
-
 ![OrionScript Logo](OrionScriptLogo1Square.png)
 
 **OrionScript** is an **open-source programming language** developed by the **Orion Foundation**.
