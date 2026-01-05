@@ -1,4 +1,5 @@
 # `let` Keyword
+Not to be mistaken with [const](https://github.com/TheFluxite/OrionScript/wiki/const)
 
 The `let` keyword is used to **declare mutable variables** in OrionScript.
 
